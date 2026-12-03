@@ -1,8 +1,8 @@
-# Image Classifier
+# Clasificador de Imágenes
 
-A simple Gradio app that classifies uploaded images with the Hugging Face model [`google/vit-base-patch16-224`](https://huggingface.co/google/vit-base-patch16-224).
+Es una aplicación basada en el siguiente modelo desarrollado por Google: [`google/vit-base-patch16-224`](https://huggingface.co/google/vit-base-patch16-224).
 
-## Run locally
+## Localmente
 
 ```bash
 python -m venv .venv
@@ -11,4 +11,4 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open the local URL printed by Gradio and upload an image. The model is downloaded from Hugging Face the first time the app runs.
+Para ingresar a la aplicación, abre la liga que produce el código y sube tu imagen. El modelo es descargado desde Hugging Face.
